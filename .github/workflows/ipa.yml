@@ -1,4 +1,4 @@
-name: Build IPA with tweaks
+name: Build IPA with tweaks prerelease
 on:
   workflow_dispatch:
     inputs:
@@ -10,7 +10,7 @@ on:
       branch:
         description: 'Branch to build from'
         required: true
-        default: 'main'
+        default: 'pre-release'
 
       ipa_url:
         description: "URL to the decrypted IPA file"
